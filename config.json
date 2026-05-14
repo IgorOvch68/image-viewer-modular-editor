@@ -1,0 +1,10 @@
+{
+  "target_folder": "C:/Users/Professional/Desktop/Гибрид_work/output/uncertain_likely_good",
+  "category_folders": {
+    "good": "D:/Почистить/2026-04-21_bmp3_t62_t72_t80_no_disguise_orlan/стилизованные_до_отбора/folder_2/good",
+    "doubtful": "D:/Почистить/2026-04-21_bmp3_t62_t72_t80_no_disguise_orlan/стилизованные_до_отбора/folder_2/doubtful",
+    "bad": "D:/Почистить/2026-04-21_bmp3_t62_t72_t80_no_disguise_orlan/стилизованные_до_отбора/folder_2/bad"
+  },
+  "custom_folder": "D:/Почистить/2026-04-21_bmp3_t62_t72_t80_no_disguise_orlan/стилизованные_до_отбора/folder_2/Мангал",
+  "ask": false
+}
